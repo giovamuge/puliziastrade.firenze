@@ -4,7 +4,7 @@
 	import Seo from "$lib/components/Seo.svelte";
 	import { breadcrumbLd, clampDescription } from "$lib/seo";
 	import { parseIsoDate } from "$lib/domain/civil-date";
-	import { OFFICIAL_CHANNELS } from "$lib/site";
+	import { OFFICIAL_CHANNELS, REPO_URL } from "$lib/site";
 
 	let { data } = $props();
 	const prefs = usePreferences();
@@ -287,5 +287,12 @@
 			{m.info.creditsTitle}
 		</h2>
 		<p class="text-sm">{m.info.credits}</p>
+		<p class="text-sm">
+			<a
+				class="text-primary-text underline"
+				href={REPO_URL}
+				rel="noopener">{m.common.sourceCode}</a
+			>
+		</p>
 	</section>
 </main>

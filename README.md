@@ -18,6 +18,7 @@ Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/deploy-Vercel-000?logo=vercel&logoColor=white">
   <img alt="Lingue" src="https://img.shields.io/badge/lingue-it%20·%20en%20·%20de%20·%20es%20·%20fr-535f67">
+  <a href="https://buymeacoffee.com/giovamuge"><img alt="Offrimi un caffè" src="https://img.shields.io/badge/offrimi%20un%20caffè-Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black"></a>
 </p>
 
 ## Anteprima
@@ -82,6 +83,10 @@ Tutte facoltative.
 **CI:** ogni pull request e ogni push su `main` passano formato, type check, test e build (`.github/workflows/ci.yml`). Vercel pubblica l'anteprima della PR e, dopo il merge, la produzione.
 
 **Release:** da `main` aggiornato, `npm version minor` (o `patch`) e poi `git push --follow-tags`. Il tag `v*` crea la release su GitHub con le note generate dalle PR.
+
+## Sostieni il progetto
+
+Strade Pulite è gratuito e senza pubblicità. Se ti è utile, puoi [offrirmi un caffè](https://buymeacoffee.com/giovamuge): aiuta a coprire hosting e dominio. Il contributo va allo sviluppatore, non al Comune di Firenze.
 
 ## Contribuire
 
