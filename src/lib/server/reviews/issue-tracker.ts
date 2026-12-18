@@ -1,4 +1,4 @@
-import { env } from "$env/dynamic/private";
+import * as env from "$app/env/private";
 import type { ReviewDto } from "$lib/api/contracts";
 import { formatMinutes } from "$lib/domain/civil-date";
 import { formatterFor } from "$lib/i18n";

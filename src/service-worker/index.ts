@@ -1,8 +1,5 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-import { build, files, version } from "$service-worker";
+import { version } from "$app/env";
+import { assets, immutable } from "$app/manifest";
 
 /**
  * Offline support: the app shell is cached at install. Pages are served
@@ -15,6 +12,11 @@ import { build, files, version } from "$service-worker";
  */
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const SHELL = `shell-${version}`;
+/** The manifest lists paths relative to the base path (empty here): make them absolute. */
+const absolute = ({ path }: { path: string }) =>
+	path.startsWith("/") ? path : `/${path}`;
+const build = immutable.map(absolute);
+const files = assets.map(absolute);
 const DATA = "data-v1";
 const CACHEABLE_API = /^\/api\/(map|streets\/|meta)/;
 /** Recently viewed streets kept for offline use (plus map and meta). */
