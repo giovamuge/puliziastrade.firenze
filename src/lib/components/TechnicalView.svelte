@@ -16,9 +16,7 @@
 				.flatMap((s) => s.featureIds)
 				.join(", ")], [m.dataVersion, street.dataVersion]] as [label, value] (label)}
 		<div class="grid gap-1 p-3">
-			<dt
-				class="text-xs font-medium text-muted"
-			>
+			<dt class="text-xs font-medium text-muted">
 				{label}
 			</dt>
 			<dd class="font-mono text-xs break-all">{value}</dd>

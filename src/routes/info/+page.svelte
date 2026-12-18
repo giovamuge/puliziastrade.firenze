@@ -99,9 +99,7 @@
 		<dl class="grid grid-cols-2 gap-3 sm:grid-cols-4">
 			{#each counts as [label, value] (label)}
 				<div class="card p-4">
-					<dt
-						class="text-xs font-medium text-muted"
-					>
+					<dt class="text-xs font-medium text-muted">
 						{label}
 					</dt>
 					<dd

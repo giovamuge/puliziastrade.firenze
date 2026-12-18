@@ -33,8 +33,7 @@
 		{prefs.m.settings.title}
 	</h2>
 	<fieldset>
-		<legend
-			class="mb-1.5 text-xs font-medium text-muted"
+		<legend class="mb-1.5 text-xs font-medium text-muted"
 			>{prefs.m.settings.theme}</legend
 		>
 		<div class="grid grid-cols-3 gap-1 rounded-xl bg-surface-2 p-1">
