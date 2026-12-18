@@ -1,5 +1,5 @@
 import type { PageServerLoad } from "./$types";
-import { env } from "$env/dynamic/public";
+import * as env from "$app/env/public";
 import { siteOrigin } from "$lib/server/site-url";
 import { isLocale, matchLocale, parseAcceptLanguage } from "$lib/i18n";
 
