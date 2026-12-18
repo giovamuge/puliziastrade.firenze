@@ -3,6 +3,7 @@
 .vercel
 build
 node_modules
+.claude
 package-lock.json
 
 # Assets and docs media
