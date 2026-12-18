@@ -1,4 +1,4 @@
-import type { Handle } from "@sveltejs/kit";
+import type { Handle } from "@sveltejs/kit/hooks";
 import { DEFAULT_LOCALE } from "$lib/i18n";
 import { isPreviewDeployment } from "$lib/server/site-url";
 
@@ -7,7 +7,7 @@ import { isPreviewDeployment } from "$lib/server/site-url";
  * - Preview deployments answer with `X-Robots-Tag: noindex`, so only production is indexed.
  * - Security headers on every server response (static files are served by the CDN as is).
  */
-/** Sent with every server response (pages and API); the CSP comes from svelte.config.js. */
+/** Sent with every server response (pages and API); the CSP comes from vite.config.ts. */
 const SECURITY_HEADERS = {
 	"x-content-type-options": "nosniff",
 	"x-frame-options": "DENY",
