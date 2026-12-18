@@ -8,6 +8,10 @@ updates:
       npm:
         patterns: ["*"]
         update-types: [minor, patch]
+    ignore:
+      # SvelteKit 3 needs TypeScript 6 or >= 7.1
+      - dependency-name: typescript
+        versions: [">= 7.0.0, < 7.1.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

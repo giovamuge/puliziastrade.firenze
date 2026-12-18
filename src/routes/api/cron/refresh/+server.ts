@@ -1,6 +1,6 @@
 import { json } from "@sveltejs/kit";
-import { dev } from "$app/environment";
-import { env } from "$env/dynamic/private";
+import { dev } from "$app/env";
+import * as env from "$app/env/private";
 import type { RequestHandler } from "./$types";
 import { getDatasetService } from "$lib/server/dataset/dataset-service";
 import { NO_STORE, apiError } from "$lib/server/http";

@@ -38,7 +38,7 @@ Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset
 
 ## Avvio in locale
 
-Richiede Node.js 20+.
+Richiede Node.js 22.17+.
 
 ```sh
 git clone https://github.com/giovamuge/puliziastrade.firenze.git
