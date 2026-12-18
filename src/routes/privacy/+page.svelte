@@ -35,8 +35,10 @@
 				{data.owner.name} ·
 				<a
 					class="text-primary-text underline"
-					href="mailto:{data.owner.email}">{data.owner.email}</a
+					href="mailto:{data.owner.email}"
 				>
+					{data.owner.email}
+				</a>
 			</p>
 		{:else}
 			<p class="text-sm">{p.controllerMissing}</p>

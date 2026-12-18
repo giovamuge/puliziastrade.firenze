@@ -35,9 +35,9 @@
 							: ""}
 					</span>
 				</span>
-				<span class="chip shrink-0 {TONE_CLASSES[status.tone]}"
-					>{status.badge}</span
-				>
+				<span class="chip shrink-0 {TONE_CLASSES[status.tone]}">
+					{status.badge}
+				</span>
 			</button>
 		</li>
 	{/each}

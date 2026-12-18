@@ -39,17 +39,20 @@
 		<div class="min-w-0 flex-1 space-y-2">
 			<p>{prefs.m.notice.text}</p>
 			<p class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-semibold">
-				<a href="/info#avvertenze" class="underline"
-					>{prefs.m.notice.details}</a
-				>
-				<a href="/privacy" class="underline">{prefs.m.common.privacy}</a
-				>
+				<a href="/info#avvertenze" class="underline">
+					{prefs.m.notice.details}
+				</a>
+				<a href="/privacy" class="underline">
+					{prefs.m.common.privacy}
+				</a>
 			</p>
 		</div>
 		<button
 			type="button"
 			class="btn-secondary min-h-9 shrink-0 px-3 text-xs"
-			onclick={dismiss}>{prefs.m.notice.ok}</button
+			onclick={dismiss}
 		>
+			{prefs.m.notice.ok}
+		</button>
 	</aside>
 {/if}

@@ -84,9 +84,9 @@
 				<span aria-hidden="true">›</span>
 			</li>
 			<li>
-				<a class="text-primary-text underline" href="/strade"
-					>{m.seo.allStreets}</a
-				> <span aria-hidden="true">›</span>
+				<a class="text-primary-text underline" href="/strade">
+					{m.seo.allStreets}
+				</a> <span aria-hidden="true">›</span>
 			</li>
 			<li aria-current="page">{street.name}</li>
 		</ol>
@@ -101,25 +101,25 @@
 			<p class="flex items-center gap-3 card p-4">
 				<Icon name="broom" class="shrink-0 text-primary-text" />
 				<span>
-					<span class="block text-xs font-medium text-muted"
-						>{m.seo.next}</span
-					>
-					<span class="font-semibold"
-						>{f.longDate(parseIsoDate(next.date), true)}, {f.timeWindow(
+					<span class="block text-xs font-medium text-muted">
+						{m.seo.next}
+					</span>
+					<span class="font-semibold">
+						{f.longDate(parseIsoDate(next.date), true)}, {f.timeWindow(
 							next.from,
 							next.to
-						)}</span
-					>
+						)}
+					</span>
 				</span>
 			</p>
 		{/if}
 		<div class="flex flex-wrap gap-2">
-			<a href={mapPath(street.slug)} class="btn-primary"
-				><Icon name="map" size={18} />{m.seo.openMap}</a
-			>
-			<a href={calendarUrl} class="btn-secondary" rel="nofollow"
-				><Icon name="calendar" size={18} />{m.seo.calendar}</a
-			>
+			<a href={mapPath(street.slug)} class="btn-primary">
+				<Icon name="map" size={18} />{m.seo.openMap}
+			</a>
+			<a href={calendarUrl} class="btn-secondary" rel="nofollow">
+				<Icon name="calendar" size={18} />{m.seo.calendar}
+			</a>
 		</div>
 	</header>
 
@@ -189,9 +189,9 @@
 					<li
 						class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 p-3"
 					>
-						<time datetime={o.date} class="font-medium"
-							>{f.longDate(parseIsoDate(o.date), true)}</time
-						>
+						<time datetime={o.date} class="font-medium">
+							{f.longDate(parseIsoDate(o.date), true)}
+						</time>
 						<span class="text-sm text-muted tabular-nums">
 							{f.timeWindow(o.from, o.to)}{#if multiGroup}
 								· {o.wholeStreet
@@ -224,8 +224,10 @@
 					<li>
 						<a
 							class="btn-secondary min-h-10 px-3 font-medium"
-							href={streetPath(n.slug)}>{n.name}</a
+							href={streetPath(n.slug)}
 						>
+							{n.name}
+						</a>
 					</li>
 				{/each}
 			</ul>
@@ -241,13 +243,13 @@
 			)}
 		</p>
 		<p>
-			<a class="text-primary-text underline" href="/info#avvertenze"
-				>{m.street.sourceMore}</a
-			>
+			<a class="text-primary-text underline" href="/info#avvertenze">
+				{m.street.sourceMore}
+			</a>
 			·
-			<a class="text-primary-text underline" href="/strade"
-				>{m.seo.allStreets}</a
-			>
+			<a class="text-primary-text underline" href="/strade">
+				{m.seo.allStreets}
+			</a>
 		</p>
 	</footer>
 </main>
