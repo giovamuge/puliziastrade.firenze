@@ -101,8 +101,7 @@
 			<p class="flex items-center gap-3 card p-4">
 				<Icon name="broom" class="shrink-0 text-primary-text" />
 				<span>
-					<span
-						class="block text-xs font-medium text-muted"
+					<span class="block text-xs font-medium text-muted"
 						>{m.seo.next}</span
 					>
 					<span class="font-semibold"

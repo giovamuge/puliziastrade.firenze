@@ -62,6 +62,7 @@ export const it = {
 		newTab: "(si apre in una nuova scheda)",
 		unofficial: "Progetto non ufficiale",
 		privacy: "Privacy e cookie",
+		sourceCode: "Codice su GitHub",
 	},
 	actions: { reminder: "Promemoria", verify: "Segnala" },
 	notice: {

@@ -59,6 +59,7 @@ export const fr = {
 		newTab: "(s’ouvre dans un nouvel onglet)",
 		unofficial: "Projet non officiel",
 		privacy: "Confidentialité et cookies",
+		sourceCode: "Code sur GitHub",
 	},
 	actions: { reminder: "Rappel", verify: "Signaler" },
 	notice: {
