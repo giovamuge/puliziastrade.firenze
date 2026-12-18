@@ -60,6 +60,7 @@ export const de = {
 		newTab: "(öffnet in neuem Tab)",
 		unofficial: "Inoffizielles Projekt",
 		privacy: "Datenschutz & Cookies",
+		sourceCode: "Quellcode auf GitHub",
 	},
 	actions: { reminder: "Erinnerung", verify: "Melden" },
 	notice: {
