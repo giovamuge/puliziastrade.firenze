@@ -1,6 +1,6 @@
 import * as v from "valibot";
-import { dev } from "$app/environment";
-import { env } from "$env/dynamic/private";
+import { dev } from "$app/env";
+import * as env from "$app/env/private";
 import {
 	REVIEW_OUTCOMES,
 	type ApiErrorCode,
