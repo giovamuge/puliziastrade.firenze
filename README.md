@@ -76,6 +76,10 @@ Tutte facoltative.
 
 **Deploy:** importa il repository su Vercel, collega Upstash (Redis, piano Free, Francoforte) da _Storage_, imposta le variabili.
 
+**CI:** ogni pull request e ogni push su `main` passano formato, type check, test e build (`.github/workflows/ci.yml`). Vercel pubblica l'anteprima della PR e, dopo il merge, la produzione.
+
+**Release:** da `main` aggiornato, `npm version minor` (o `patch`) e poi `git push --follow-tags`. Il tag `v*` crea la release su GitHub con le note generate dalle PR.
+
 ## Contribuire
 
 Apri una [issue](https://github.com/giovamuge/puliziastrade.firenze/issues) per bug e proposte, poi una pull request da un branch `feat/…` o `fix/…`.
