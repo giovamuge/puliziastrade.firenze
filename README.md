@@ -7,13 +7,13 @@
 <p align="center">
   Quando passa la pulizia strade nella tua via a Firenze: mappa, orari per tratto, promemoria sul calendario e segnalazioni.
 </br>
-<strong>Stack:</strong> SvelteKit 2 · Svelte 5 · TypeScript · Tailwind CSS 4 · MapLibre GL · Upstash Redis · Vercel
+<strong>Stack:</strong> SvelteKit 3 · Svelte 5 · TypeScript · Tailwind CSS 4 · MapLibre GL · Upstash Redis · Vercel
 </p>
 
 <p align="center">
   <a href="LICENSE.md"><img alt="Licenza: PolyForm Noncommercial" src="https://img.shields.io/badge/licenza-PolyForm%20Noncommercial-a6192e"></a>
   <a href="https://opendata.comune.fi.it/page_dataset_show?id=pulizia-strade"><img alt="Dati: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/dati-CC%20BY--NC--SA%204.0-5b2a86"></a>
-  <img alt="SvelteKit 2" src="https://img.shields.io/badge/SvelteKit-2-ff3e00?logo=svelte&logoColor=white">
+  <img alt="SvelteKit 3" src="https://img.shields.io/badge/SvelteKit-3-ff3e00?logo=svelte&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/deploy-Vercel-000?logo=vercel&logoColor=white">
   <img alt="Lingue" src="https://img.shields.io/badge/lingue-it%20·%20en%20·%20de%20·%20es%20·%20fr-535f67">
