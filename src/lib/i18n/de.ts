@@ -63,7 +63,7 @@ export const de = {
 	},
 	actions: { reminder: "Erinnerung", verify: "Melden" },
 	notice: {
-		text: "Inoffizieller Dienst. Zeiten aus den Open Data der Stadt Florenz (geliefert von Alia), wöchentlich aktualisiert: Bei Abweichungen gilt die Beschilderung. Wir nutzen nur technischen Speicher, keine Tracking-Cookies.",
+		text: "Inoffizieller Dienst auf Basis der Open Data der Stadt Florenz, wöchentlich aktualisiert. Es gilt die Beschilderung. Keine Tracking-Cookies.",
 		details: "Quellen",
 		ok: "Verstanden",
 	},

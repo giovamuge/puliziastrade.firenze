@@ -20,7 +20,7 @@
 			{#each MODES as mode (mode)}
 				<!-- Width follows the text (flex-auto), so a long label takes the room short ones leave. -->
 				<label
-					class="grid min-h-9 flex-auto cursor-pointer place-items-center rounded-xl px-2.5 text-center text-xs font-semibold whitespace-nowrap text-text hover:bg-surface-2 has-checked:bg-primary has-checked:text-on-primary has-focus-visible:outline-2 has-focus-visible:outline-accent sm:flex-none sm:px-3"
+					class="grid min-h-9 flex-auto cursor-pointer place-items-center rounded-xl px-2.5 text-center text-xs font-semibold whitespace-nowrap text-text hover:bg-surface-2 has-checked:bg-text has-checked:text-bg has-focus-visible:outline-2 has-focus-visible:outline-accent sm:flex-none sm:px-3"
 				>
 					<input
 						type="radio"

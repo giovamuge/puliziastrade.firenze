@@ -102,7 +102,7 @@
 				<Icon name="broom" class="shrink-0 text-primary-text" />
 				<span>
 					<span
-						class="block text-xs font-semibold tracking-wide text-muted uppercase"
+						class="block text-xs font-medium text-muted"
 						>{m.seo.next}</span
 					>
 					<span class="font-semibold"
