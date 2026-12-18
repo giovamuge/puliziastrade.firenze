@@ -19,8 +19,7 @@
 				<span class="block font-serif text-lg font-semibold"
 					>{m.common.appName}</span
 				>
-				<span
-					class="block text-xs font-medium text-muted"
+				<span class="block text-xs font-medium text-muted"
 					>{m.common.city} · {m.common.tagline}</span
 				>
 			</span>

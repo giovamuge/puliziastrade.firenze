@@ -70,6 +70,7 @@ export const en = {
 		newTab: "(opens in a new tab)",
 		unofficial: "Unofficial project",
 		privacy: "Privacy & cookies",
+		sourceCode: "Source on GitHub",
 	},
 	actions: { reminder: "Reminder", verify: "Report" },
 	notice: {
