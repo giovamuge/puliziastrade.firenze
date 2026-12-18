@@ -65,7 +65,7 @@ export const it = {
 	},
 	actions: { reminder: "Promemoria", verify: "Segnala" },
 	notice: {
-		text: "Servizio non ufficiale. Orari tratti dagli open data del Comune di Firenze (forniti da Alia), aggiornati ogni settimana: in caso di differenze fa fede la segnaletica stradale. Usiamo solo memorie tecniche, nessun cookie di profilazione.",
+		text: "Servizio non ufficiale sugli open data del Comune di Firenze, aggiornati ogni settimana. Fa fede la segnaletica stradale. Nessun cookie di profilazione.",
 		details: "Fonti",
 		ok: "Ho capito",
 	},

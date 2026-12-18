@@ -22,17 +22,20 @@ Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset
 
 ## Anteprima
 
-**Desktop:** cerca una via e vedi subito quando passa la pulizia, tratto per tratto.
-
-<p align="center">
-  <img src="docs/desktop.gif" alt="Ricerca di una via e apertura del pannello con orari e prossima pulizia, su desktop" width="860">
-</p>
-
-**Telefono:** mappa a tutto schermo e foglio con giorno e orario della prossima pulizia.
-
-<p align="center">
-  <img src="docs/phone.gif" alt="Apertura di una via su telefono: caricamento, mappa e foglio con la prossima pulizia" width="300">
-</p>
+<table>
+  <tr>
+    <th width="78%">Desktop</th>
+    <th width="22%">Telefono</th>
+  </tr>
+  <tr>
+    <td><img src="docs/desktop.gif" alt="Ricerca di una via e apertura del pannello con orari e prossima pulizia, su desktop"></td>
+    <td><img src="docs/phone.gif" alt="Apertura di una via su telefono: caricamento, mappa e foglio con la prossima pulizia"></td>
+  </tr>
+  <tr>
+    <td>Cerca una via e vedi quando passa la pulizia, tratto per tratto</td>
+    <td>Mappa a tutto schermo e foglio con la prossima pulizia</td>
+  </tr>
+</table>
 
 ## Avvio in locale
 

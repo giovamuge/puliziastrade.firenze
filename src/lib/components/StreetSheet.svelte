@@ -197,7 +197,7 @@
 
 	{#if app.streetStatus === "loading" && !street}
 		<div class="space-y-3 pt-2" role="status" aria-label={m.common.loading}>
-			<div class="h-32 animate-pulse rounded-3xl bg-surface-2"></div>
+			<div class="h-32 animate-pulse rounded-2xl bg-surface-2"></div>
 			<div class="h-16 animate-pulse rounded-2xl bg-surface-2"></div>
 			<div class="h-40 animate-pulse rounded-2xl bg-surface-2"></div>
 		</div>

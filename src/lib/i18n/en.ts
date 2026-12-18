@@ -73,7 +73,7 @@ export const en = {
 	},
 	actions: { reminder: "Reminder", verify: "Report" },
 	notice: {
-		text: "Unofficial service. Times come from the City of Florence open data (provided by Alia), updated weekly: if they differ, road signs prevail. We only use technical storage, no profiling cookies.",
+		text: "Unofficial service built on the City of Florence open data, updated weekly. Road signs prevail. No profiling cookies.",
 		details: "Sources",
 		ok: "Got it",
 	},

@@ -63,7 +63,7 @@ export const es = {
 	},
 	actions: { reminder: "Recordatorio", verify: "Informar" },
 	notice: {
-		text: "Servicio no oficial. Horarios de los datos abiertos del Ayuntamiento de Florencia (proporcionados por Alia), actualizados cada semana: si hay diferencias, prevalece la señalización vial. Solo usamos almacenamiento técnico, sin cookies de perfilado.",
+		text: "Servicio no oficial basado en los datos abiertos del Ayuntamiento de Florencia, actualizados cada semana. Prevalece la señalización vial. Sin cookies de perfilado.",
 		details: "Fuentes",
 		ok: "Entendido",
 	},
