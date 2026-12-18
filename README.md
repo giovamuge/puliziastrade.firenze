@@ -5,8 +5,7 @@
 <h1 align="center">Strade Pulite · Firenze</h1>
 
 <p align="center">
-  Quando passa la pulizia strade nella tua via a Firenze: mappa, orari per tratto, promemoria sul calendario e segnalazioni. </br> 
-Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset_show?id=pulizia-strade">open data del Comune di Firenze</a>. Fa fede la segnaletica stradale.
+  Quando passa la pulizia strade nella tua via a Firenze: mappa, orari per tratto, promemoria sul calendario e segnalazioni.
 </br>
 <strong>Stack:</strong> SvelteKit 2 · Svelte 5 · TypeScript · Tailwind CSS 4 · MapLibre GL · Upstash Redis · Vercel
 </p>
@@ -20,6 +19,9 @@ Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset
   <img alt="Lingue" src="https://img.shields.io/badge/lingue-it%20·%20en%20·%20de%20·%20es%20·%20fr-535f67">
   <a href="https://buymeacoffee.com/giovamuge"><img alt="Offrimi un caffè" src="https://img.shields.io/badge/offrimi%20un%20caffè-Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black"></a>
 </p>
+
+> [!IMPORTANT]
+> **Progetto non ufficiale**, non affiliato al Comune di Firenze né ad Alia. Usa gli [open data del Comune di Firenze](https://opendata.comune.fi.it/page_dataset_show?id=pulizia-strade), aggiornati ogni settimana: fa sempre fede la segnaletica stradale.
 
 <table>
   <tr>
