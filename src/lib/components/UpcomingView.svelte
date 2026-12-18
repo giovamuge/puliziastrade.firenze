@@ -18,20 +18,20 @@
 				{@const day = parseIsoDate(o.date)}
 				<li class="flex items-center justify-between gap-3 px-3 py-2.5">
 					<span class="min-w-0">
-						<span class="block font-medium"
-							>{prefs.f.longDate(day, true)}</span
-						>
+						<span class="block font-medium">
+							{prefs.f.longDate(day, true)}
+						</span>
 						<!-- The stretch only when none is chosen: otherwise every row would repeat the header. -->
-						<span class="block text-sm text-muted"
-							>{prefs.f.timeWindow(o.from, o.to)}{model.focus <
+						<span class="block text-sm text-muted">
+							{prefs.f.timeWindow(o.from, o.to)}{model.focus <
 								0 && model.multiGroup
 								? ` · ${model.scopeOf(o)}`
-								: ""}</span
-						>
+								: ""}
+						</span>
 					</span>
-					<span class="text-sm whitespace-nowrap text-muted"
-						>{relativeDay(day, app.clock.now.day, prefs.f)}</span
-					>
+					<span class="text-sm whitespace-nowrap text-muted">
+						{relativeDay(day, app.clock.now.day, prefs.f)}
+					</span>
 				</li>
 			{/each}
 		</ol>

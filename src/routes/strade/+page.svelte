@@ -56,8 +56,9 @@
 					<a
 						href="#lettera-{letter}"
 						class="grid size-9 place-items-center rounded-lg font-semibold hover:bg-surface-2"
-						>{letter}</a
 					>
+						{letter}
+					</a>
 				</li>
 			{/each}
 		</ul>
@@ -77,8 +78,10 @@
 					<li>
 						<a
 							class="block py-1 underline-offset-2 hover:text-primary-text hover:underline"
-							href={streetPath(street.slug)}>{street.name}</a
+							href={streetPath(street.slug)}
 						>
+							{street.name}
+						</a>
 					</li>
 				{/each}
 			</ul>

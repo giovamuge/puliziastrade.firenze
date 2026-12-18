@@ -250,9 +250,9 @@
 					: 'text-muted'}"
 				onclick={() => (onlyGroup = true)}
 			>
-				{m.scopeSegment}<span class="block font-normal text-muted"
-					>{groupLabel(group)}</span
-				>
+				{m.scopeSegment}<span class="block font-normal text-muted">
+					{groupLabel(group)}
+				</span>
 			</button>
 			<button
 				type="button"
@@ -285,15 +285,16 @@
 						bind:group={mode}
 						aria-describedby="{uid}-mode-{option.value}"
 					/>
-					<span class="text-sm"
-						><span class="block font-semibold"
-							>{option.label()}</span
-						><span
+					<span class="text-sm">
+						<span class="block font-semibold">
+							{option.label()}
+						</span><span
 							id="{uid}-mode-{option.value}"
 							class="block text-xs text-muted"
-							>{option.hint()}</span
-						></span
-					>
+						>
+							{option.hint()}
+						</span>
+					</span>
 				</label>
 			{/each}
 		</div>
@@ -313,9 +314,9 @@
 						value={option.value}
 						bind:group={alarm}
 					/>
-					{option.label()}{#if option.hint}<span class="sr-only"
-							>: {option.hint()}</span
-						>{/if}
+					{option.label()}{#if option.hint}<span class="sr-only">
+							: {option.hint()}
+						</span>{/if}
 				</label>
 			{/each}
 		</div>
@@ -368,19 +369,20 @@
 				{m.add}
 			</h3>
 			<div class="grid grid-cols-2 gap-2">
-				<a class="btn-primary px-3" href={appleUrl}
-					><Icon name="calendar" />{m.apple}</a
-				>
+				<a class="btn-primary px-3" href={appleUrl}>
+					<Icon name="calendar" />{m.apple}
+				</a>
 				{#if googleUrl}
 					<a
 						class="btn-primary px-3"
 						href={googleUrl}
 						target="_blank"
 						rel="noopener noreferrer"
-						><Icon name="calendar" />{m.google}<span class="sr-only"
-							>{prefs.m.common.newTab}</span
-						></a
 					>
+						<Icon name="calendar" />{m.google}<span class="sr-only">
+							{prefs.m.common.newTab}
+						</span>
+					</a>
 				{/if}
 				{#if outlookUrl}
 					<a
@@ -388,14 +390,17 @@
 						href={outlookUrl}
 						target="_blank"
 						rel="noopener noreferrer"
-						><Icon name="calendar" />{m.outlook}<span
-							class="sr-only">{prefs.m.common.newTab}</span
-						></a
 					>
+						<Icon name="calendar" />{m.outlook}<span
+							class="sr-only"
+						>
+							{prefs.m.common.newTab}
+						</span>
+					</a>
 				{/if}
-				<a class="btn-primary px-3" href={path} download
-					><Icon name="download" />{m.download}</a
-				>
+				<a class="btn-primary px-3" href={path} download>
+					<Icon name="download" />{m.download}
+				</a>
 			</div>
 			{#if mode === "feed"}
 				<button

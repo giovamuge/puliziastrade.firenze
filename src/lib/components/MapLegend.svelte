@@ -47,8 +47,8 @@
 	<ul class="space-y-2 text-sm">
 		{#each entries as entry, i (entry.value)}
 			<li class="flex items-center gap-3">
-				<svg width="34" height="12" aria-hidden="true"
-					><line
+				<svg width="34" height="12" aria-hidden="true">
+					<line
 						x1="3"
 						y1="6"
 						x2="31"
@@ -56,17 +56,17 @@
 						stroke={entry.color}
 						stroke-width={Math.max(1.5, entry.width)}
 						stroke-linecap="round"
-					/></svg
-				>
+					/>
+				</svg>
 				<span>{labels[i]}</span>
 				{#if app.mapCounts.length && app.mapMode !== "reviews"}
-					<span class="ml-auto text-muted tabular-nums"
-						>{prefs.f.number(
+					<span class="ml-auto text-muted tabular-nums">
+						{prefs.f.number(
 							app.mapCounts[
 								entry.value === NO_BAND ? 7 : entry.value
 							] ?? 0
-						)}</span
-					>
+						)}
+					</span>
 				{/if}
 			</li>
 		{/each}

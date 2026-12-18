@@ -101,9 +101,9 @@
 					? ` · ${model.lastDone.scope}`
 					: ""}
 			</span>
-			<span class="shrink-0 font-semibold text-primary-text"
-				>{m.reviews.promptCta} ›</span
-			>
+			<span class="shrink-0 font-semibold text-primary-text">
+				{m.reviews.promptCta} ›
+			</span>
 		</button>
 	{/if}
 
