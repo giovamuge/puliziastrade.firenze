@@ -4,6 +4,7 @@
 		type ThemePreference,
 	} from "$lib/client/preferences.svelte";
 	import { LOCALES, LOCALE_NAMES, isLocale } from "$lib/i18n";
+	import { REPO_URL } from "$lib/site";
 	import Icon from "./Icon.svelte";
 
 	/** Theme + language settings in a native popover (light-dismiss, Esc, top layer). */
@@ -95,6 +96,9 @@
 		>
 		<a href="/privacy" class="btn-ghost w-full justify-start"
 			><Icon name="check" size={18} />{prefs.m.common.privacy}</a
+		>
+		<a href={REPO_URL} class="btn-ghost w-full justify-start" rel="noopener"
+			><Icon name="external" size={18} />{prefs.m.common.sourceCode}</a
 		>
 	</nav>
 </div>
