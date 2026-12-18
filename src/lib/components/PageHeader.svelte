@@ -20,7 +20,7 @@
 					>{m.common.appName}</span
 				>
 				<span
-					class="block text-xs font-medium tracking-wide text-muted uppercase"
+					class="block text-xs font-medium text-muted"
 					>{m.common.city} · {m.common.tagline}</span
 				>
 			</span>

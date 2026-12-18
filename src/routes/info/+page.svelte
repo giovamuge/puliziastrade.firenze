@@ -100,7 +100,7 @@
 			{#each counts as [label, value] (label)}
 				<div class="card p-4">
 					<dt
-						class="text-xs font-semibold tracking-wide text-muted uppercase"
+						class="text-xs font-medium text-muted"
 					>
 						{label}
 					</dt>

@@ -76,7 +76,7 @@
 					class="text-[0.65rem] font-semibold uppercase opacity-80"
 					aria-hidden="true">{cell.initial}</span
 				>
-				<span class="text-sm font-bold tabular-nums" aria-hidden="true"
+				<span class="text-sm font-semibold tabular-nums" aria-hidden="true"
 					>{cell.number}</span
 				>
 				{#if cell.done}

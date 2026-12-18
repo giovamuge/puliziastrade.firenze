@@ -16,6 +16,7 @@
 	const app = useAppState();
 	const prefs = usePreferences();
 	const uid = $props.id();
+	const QUIET = new Set(["week", "later", "none"]);
 
 	const status = $derived(windowStatus(slot, app.clock.now, prefs.f));
 	const day = $derived(slot ? parseIsoDate(slot.date) : -1);
@@ -61,7 +62,7 @@
 </script>
 
 <section
-	class="overflow-hidden rounded-3xl {TONE_CLASSES[status.tone]}"
+	class="overflow-hidden rounded-2xl {TONE_CLASSES[status.tone]}"
 	aria-labelledby="{uid}-title"
 	aria-live="polite"
 	aria-atomic="true"
@@ -73,7 +74,7 @@
 				aria-hidden="true"
 			>
 				<span
-					class="bg-primary py-1 text-[0.7rem] font-bold tracking-wider text-on-primary uppercase"
+					class="bg-primary py-1 text-[0.7rem] font-semibold tracking-wide text-on-primary uppercase"
 					>{leaf.weekday}</span
 				>
 				<span class="text-4xl leading-tight font-semibold tabular-nums"
@@ -93,13 +94,15 @@
 					{prefs.m.status.nextTitle}
 				</h3>
 				{#if slot}<span
-						class="rounded-full bg-black/10 px-2.5 py-0.5 text-sm font-semibold whitespace-nowrap"
+						class="text-sm font-semibold whitespace-nowrap tabular-nums"
 						>{status.badge}</span
 					>{/if}
 			</div>
 			{#if slot && time}
+				<!-- The time window is the answer: full text colour on the quiet tones. -->
 				<p
 					class="mt-1.5 leading-none font-semibold tracking-[-0.02em] whitespace-nowrap tabular-nums"
+					class:text-text={QUIET.has(status.tone)}
 					style:font-size="min(3.5rem, calc(100cqi / {(
 						time.length * 0.56
 					).toFixed(2)}))"
@@ -131,7 +134,9 @@
 		</div>
 	{/if}
 
-	<p class="flex items-start gap-2 bg-black/10 px-4 py-2.5 text-sm">
+	<p
+		class="flex items-start gap-2 border-t border-current/15 px-4 py-3 text-sm"
+	>
 		<Icon name="car" size={18} class="mt-0.5 shrink-0" />{status.advice}
 	</p>
 </section>

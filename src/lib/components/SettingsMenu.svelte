@@ -28,12 +28,12 @@
 	class="fixed top-16 right-3 left-auto w-72 max-w-[calc(100vw-1.5rem)] space-y-4 glass p-4 max-sm:top-auto max-sm:right-2 max-sm:bottom-2 max-sm:left-2 max-sm:w-auto"
 	aria-labelledby="{uid}-title"
 >
-	<h2 id="{uid}-title" class="font-sans text-sm font-bold">
+	<h2 id="{uid}-title" class="font-sans text-sm font-semibold">
 		{prefs.m.settings.title}
 	</h2>
 	<fieldset>
 		<legend
-			class="mb-1.5 text-xs font-semibold tracking-wide text-muted uppercase"
+			class="mb-1.5 text-xs font-medium text-muted"
 			>{prefs.m.settings.theme}</legend
 		>
 		<div class="grid grid-cols-3 gap-1 rounded-xl bg-surface-2 p-1">
@@ -57,7 +57,7 @@
 	<div>
 		<label
 			for="{uid}-lang"
-			class="mb-1.5 block text-xs font-semibold tracking-wide text-muted uppercase"
+			class="mb-1.5 block text-xs font-medium text-muted"
 			>{prefs.m.settings.language}</label
 		>
 		<select

@@ -31,7 +31,7 @@
 	aria-labelledby="{uid}-title"
 >
 	<div class="mb-2 flex items-center justify-between gap-2">
-		<h2 id="{uid}-title" class="font-sans text-sm font-bold">
+		<h2 id="{uid}-title" class="font-sans text-sm font-semibold">
 			{prefs.m.map.legend} · {prefs.m.map.modes[app.mapMode]}
 		</h2>
 		<button
