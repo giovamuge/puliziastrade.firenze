@@ -75,14 +75,15 @@
 			>
 				<span
 					class="bg-primary py-1 text-[0.7rem] font-semibold tracking-wide text-on-primary uppercase"
-					>{leaf.weekday}</span
 				>
-				<span class="text-4xl leading-tight font-semibold tabular-nums"
-					>{leaf.date}</span
-				>
-				<span class="pb-1.5 text-xs font-semibold text-muted uppercase"
-					>{leaf.month}</span
-				>
+					{leaf.weekday}
+				</span>
+				<span class="text-4xl leading-tight font-semibold tabular-nums">
+					{leaf.date}
+				</span>
+				<span class="pb-1.5 text-xs font-semibold text-muted uppercase">
+					{leaf.month}
+				</span>
 			</div>
 		{/if}
 		<!-- One group beside the leaf: title and how far away it is, then the time window filling the width. -->
@@ -95,8 +96,9 @@
 				</h3>
 				{#if slot}<span
 						class="text-sm font-semibold whitespace-nowrap tabular-nums"
-						>{status.badge}</span
-					>{/if}
+					>
+						{status.badge}
+					</span>{/if}
 			</div>
 			{#if slot && time}
 				<!-- The time window is the answer: full text colour on the quiet tones. -->

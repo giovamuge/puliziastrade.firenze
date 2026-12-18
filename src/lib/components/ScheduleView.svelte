@@ -63,18 +63,19 @@
 							</span>
 							<span
 								class="chip shrink-0 {TONE_CLASSES[next.tone]}"
-								>{next.badge}</span
 							>
+								{next.badge}
+							</span>
 						</span>
 						<span class="mt-2 block space-y-0.5 text-sm">
 							{#each group.rules as rule (rule.weekday + "-" + rule.from)}
-								<span class="flex items-start gap-2"
-									><Icon
+								<span class="flex items-start gap-2">
+									<Icon
 										name="calendar"
 										size={16}
 										class="mt-0.5 shrink-0 text-primary-text"
-									/>{prefs.f.rule(rule)}</span
-								>
+									/>{prefs.f.rule(rule)}
+								</span>
 							{/each}
 						</span>
 					</button>

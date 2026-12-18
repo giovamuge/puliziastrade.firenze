@@ -30,9 +30,9 @@
 						bind:group={app.mapMode}
 						aria-label={prefs.m.map.modes[mode]}
 					/>
-					<span aria-hidden="true"
-						>{prefs.m.map.modesShort[mode]}</span
-					>
+					<span aria-hidden="true">
+						{prefs.m.map.modesShort[mode]}
+					</span>
 				</label>
 			{/each}
 		</div>

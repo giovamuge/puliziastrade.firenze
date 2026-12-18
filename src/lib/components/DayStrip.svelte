@@ -74,12 +74,16 @@
 			>
 				<span
 					class="text-[0.65rem] font-semibold uppercase opacity-80"
-					aria-hidden="true">{cell.initial}</span
+					aria-hidden="true"
 				>
+					{cell.initial}
+				</span>
 				<span
 					class="text-sm font-semibold tabular-nums"
-					aria-hidden="true">{cell.number}</span
+					aria-hidden="true"
 				>
+					{cell.number}
+				</span>
 				{#if cell.done}
 					<span
 						class="mt-0.5 size-1.5 rounded-full border border-primary"

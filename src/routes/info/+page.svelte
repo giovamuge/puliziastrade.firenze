@@ -126,8 +126,9 @@
 						{#each m.map.bands.slice(0, 3) as label (label)}<th
 								scope="col"
 								class="px-2 py-1 text-left text-xs font-semibold text-muted"
-								>{label}</th
-							>{/each}
+							>
+								{label}
+							</th>{/each}
 					</tr>
 				</thead>
 				<tbody>
@@ -136,8 +137,9 @@
 							<th
 								scope="row"
 								class="pr-2 text-left font-medium capitalize"
-								>{f.weekday(d)}</th
 							>
+								{f.weekday(d)}
+							</th>
 							{#each row as value, b (b)}
 								{@const ratio = value / max}
 								<td
@@ -173,14 +175,18 @@
 			<a
 				class="text-primary-text underline"
 				href={meta.source.landingPageUrl}
-				rel="noopener">{m.info.datasetLink}</a
+				rel="noopener"
 			>
+				{m.info.datasetLink}
+			</a>
 			·
 			<a
 				class="text-primary-text underline"
 				href={meta.source.licenseUrl}
-				rel="license noopener">{m.info.licenseLink}</a
+				rel="license noopener"
 			>
+				{m.info.licenseLink}
+			</a>
 		</p>
 		<p class="text-sm text-muted">
 			{m.info.refresh}
@@ -210,10 +216,11 @@
 							/\s/g,
 							''
 						)}"
-						>{m.reviews.callLandline(
-							OFFICIAL_CHANNELS.alia.phoneLandline
-						)}</a
 					>
+						{m.reviews.callLandline(
+							OFFICIAL_CHANNELS.alia.phoneLandline
+						)}
+					</a>
 				</p>
 				<p>
 					<a
@@ -222,18 +229,21 @@
 							/\s/g,
 							''
 						)}"
-						>{m.reviews.callMobile(
-							OFFICIAL_CHANNELS.alia.phoneMobile
-						)}</a
 					>
+						{m.reviews.callMobile(
+							OFFICIAL_CHANNELS.alia.phoneMobile
+						)}
+					</a>
 				</p>
 				<p class="text-muted">{OFFICIAL_CHANNELS.alia.hours}</p>
 				<p>
 					<a
 						class="text-primary-text underline"
 						href={OFFICIAL_CHANNELS.alia.url}
-						rel="noopener">{m.reviews.openForm}</a
+						rel="noopener"
 					>
+						{m.reviews.openForm}
+					</a>
 				</p>
 			</li>
 			<li class="space-y-1 card p-4">
@@ -244,15 +254,19 @@
 						href="tel:{OFFICIAL_CHANNELS.comune.phone.replace(
 							/\s/g,
 							''
-						)}">{OFFICIAL_CHANNELS.comune.phone}</a
+						)}"
 					>
+						{OFFICIAL_CHANNELS.comune.phone}
+					</a>
 				</p>
 				<p>
 					<a
 						class="text-primary-text underline"
 						href={OFFICIAL_CHANNELS.comune.url}
-						rel="noopener">{m.reviews.openForm}</a
+						rel="noopener"
 					>
+						{m.reviews.openForm}
+					</a>
 				</p>
 			</li>
 		</ul>
@@ -269,9 +283,9 @@
 		</h2>
 		<p class="text-sm">{m.info.privacy}</p>
 		<p class="text-sm">
-			<a class="text-primary-text underline" href="/privacy"
-				>{m.common.privacy}</a
-			>
+			<a class="text-primary-text underline" href="/privacy">
+				{m.common.privacy}
+			</a>
 		</p>
 	</section>
 
@@ -289,8 +303,10 @@
 			<a
 				class="text-primary-text underline"
 				href={REPO_URL}
-				rel="noopener">{m.common.sourceCode}</a
+				rel="noopener"
 			>
+				{m.common.sourceCode}
+			</a>
 		</p>
 	</section>
 </main>
