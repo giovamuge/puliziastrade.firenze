@@ -121,8 +121,9 @@
 		{#if agg && agg.count > 0}
 			<div class="card p-4">
 				<p class="text-sm">
-					<strong>{m.lastMonths(agg.count)}</strong
-					>{#if agg.ratingAverage !== null}{" · "}{m.averageQuality(
+					<strong>
+						{m.lastMonths(agg.count)}
+					</strong>{#if agg.ratingAverage !== null}{" · "}{m.averageQuality(
 							f.decimal(agg.ratingAverage)
 						)}{/if}
 				</p>
@@ -146,9 +147,9 @@
 									style:width="{pct(agg.outcomes[key])}%"
 								></span>
 							</span>
-							<span class="text-right tabular-nums"
-								>{pct(agg.outcomes[key])}%</span
-							>
+							<span class="text-right tabular-nums">
+								{pct(agg.outcomes[key])}%
+							</span>
 						</li>
 					{/each}
 				</ul>
@@ -170,9 +171,9 @@
 			<form class="space-y-5" onsubmit={submit} novalidate>
 				{#if dates.length > 1}
 					<fieldset>
-						<legend class="mb-1.5 text-sm font-semibold"
-							>{m.whichPass}</legend
-						>
+						<legend class="mb-1.5 text-sm font-semibold">
+							{m.whichPass}
+						</legend>
 						<div class="flex flex-wrap gap-2">
 							{#each dates as d (d)}
 								<label
@@ -199,8 +200,9 @@
 				{/if}
 
 				<fieldset>
-					<legend class="mb-1.5 text-sm font-semibold">{m.how}</legend
-					>
+					<legend class="mb-1.5 text-sm font-semibold">
+						{m.how}
+					</legend>
 					<div class="grid gap-2">
 						{#each REVIEW_OUTCOMES as key (key)}
 							<label
@@ -213,13 +215,15 @@
 									bind:group={outcome}
 									class="mt-1 accent-accent"
 								/>
-								<span
-									><span class="block text-sm font-medium"
-										>{m.outcomes[key].label}</span
-									><span class="block text-xs text-muted"
-										>{m.outcomes[key].hint}</span
-									></span
-								>
+								<span>
+									<span class="block text-sm font-medium">
+										{m.outcomes[key].label}
+									</span><span
+										class="block text-xs text-muted"
+									>
+										{m.outcomes[key].hint}
+									</span>
+								</span>
 							</label>
 						{/each}
 					</div>
@@ -227,12 +231,12 @@
 
 				{#if outcome && outcome !== "skipped"}
 					<fieldset>
-						<legend class="mb-1 text-sm font-semibold"
-							>{m.quality}
-							<span class="font-normal text-muted"
-								>{m.optional}</span
-							></legend
-						>
+						<legend class="mb-1 text-sm font-semibold">
+							{m.quality}
+							<span class="font-normal text-muted">
+								{m.optional}
+							</span>
+						</legend>
 						<div class="flex gap-1">
 							{#each [1, 2, 3, 4, 5] as n (n)}
 								<label
@@ -270,10 +274,10 @@
 					<label
 						for="review-note"
 						class="mb-1 block text-sm font-semibold"
-						>{m.note}
-						<span class="font-normal text-muted">{m.optional}</span
-						></label
 					>
+						{m.note}
+						<span class="font-normal text-muted">{m.optional}</span>
+					</label>
 					<textarea
 						id="review-note"
 						bind:value={note}
@@ -321,16 +325,16 @@
 
 				<!-- Honeypot for bots: hidden from people and assistive tech -->
 				<div class="hidden" aria-hidden="true">
-					<label
-						>{m.honeypot}
+					<label>
+						{m.honeypot}
 						<input
 							type="text"
 							name="website"
 							bind:value={website}
 							tabindex="-1"
 							autocomplete="off"
-						/></label
-					>
+						/>
+					</label>
 				</div>
 
 				{#if formError}<p
@@ -344,8 +348,10 @@
 				<button
 					type="submit"
 					class="btn-primary w-full"
-					disabled={sending}>{sending ? m.sending : m.send}</button
+					disabled={sending}
 				>
+					{sending ? m.sending : m.send}
+				</button>
 			</form>
 		{/if}
 
@@ -357,15 +363,15 @@
 				<ul class="divide-y divide-border text-sm">
 					{#each data.reviews.slice(0, 5) as r (r.id)}
 						<li class="py-2">
-							<span class="font-medium"
-								>{m.outcomes[r.outcome].label}</span
-							>
+							<span class="font-medium">
+								{m.outcomes[r.outcome].label}
+							</span>
 							{#if r.rating}<span class="text-muted">
-									· {r.rating}/5</span
-								>{/if}
+									· {r.rating}/5
+								</span>{/if}
 							<span class="text-muted">
-								· {f.shortDate(parseIsoDate(r.date))}</span
-							>
+								· {f.shortDate(parseIsoDate(r.date))}
+							</span>
 							{#if r.signWindow}<p class="mt-0.5 text-muted">
 									{m.signOnReview(
 										f.timeWindow(
@@ -412,10 +418,9 @@
 							/\s/g,
 							''
 						)}"
-						>{m.callLandline(
-							OFFICIAL_CHANNELS.alia.phoneLandline
-						)}</a
 					>
+						{m.callLandline(OFFICIAL_CHANNELS.alia.phoneLandline)}
+					</a>
 				</p>
 				<p>
 					<a
@@ -424,12 +429,13 @@
 							/\s/g,
 							''
 						)}"
-						>{m.callMobile(OFFICIAL_CHANNELS.alia.phoneMobile)}</a
 					>
+						{m.callMobile(OFFICIAL_CHANNELS.alia.phoneMobile)}
+					</a>
 					·
-					<span class="text-muted"
-						>{OFFICIAL_CHANNELS.alia.hours}</span
-					>
+					<span class="text-muted">
+						{OFFICIAL_CHANNELS.alia.hours}
+					</span>
 				</p>
 				<p>
 					<a
@@ -437,10 +443,11 @@
 						href={OFFICIAL_CHANNELS.alia.url}
 						target="_blank"
 						rel="noopener noreferrer"
-						>{m.openForm}<span class="sr-only">
-							{prefs.m.common.newTab}</span
-						></a
 					>
+						{m.openForm}<span class="sr-only">
+							{prefs.m.common.newTab}
+						</span>
+					</a>
 				</p>
 			</li>
 			<li>
@@ -451,18 +458,21 @@
 						href="tel:{OFFICIAL_CHANNELS.comune.phone.replace(
 							/\s/g,
 							''
-						)}">{OFFICIAL_CHANNELS.comune.phone}</a
+						)}"
 					>
+						{OFFICIAL_CHANNELS.comune.phone}
+					</a>
 					·
 					<a
 						class="text-primary-text underline"
 						href={OFFICIAL_CHANNELS.comune.url}
 						target="_blank"
 						rel="noopener noreferrer"
-						>{m.openForm}<span class="sr-only">
-							{prefs.m.common.newTab}</span
-						></a
 					>
+						{m.openForm}<span class="sr-only">
+							{prefs.m.common.newTab}
+						</span>
+					</a>
 				</p>
 			</li>
 		</ul>

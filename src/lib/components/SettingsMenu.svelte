@@ -33,9 +33,9 @@
 		{prefs.m.settings.title}
 	</h2>
 	<fieldset>
-		<legend class="mb-1.5 text-xs font-medium text-muted"
-			>{prefs.m.settings.theme}</legend
-		>
+		<legend class="mb-1.5 text-xs font-medium text-muted">
+			{prefs.m.settings.theme}
+		</legend>
 		<div class="grid grid-cols-3 gap-1 rounded-xl bg-surface-2 p-1">
 			{#each THEMES as theme (theme)}
 				<label
@@ -58,8 +58,9 @@
 		<label
 			for="{uid}-lang"
 			class="mb-1.5 block text-xs font-medium text-muted"
-			>{prefs.m.settings.language}</label
 		>
+			{prefs.m.settings.language}
+		</label>
 		<select
 			id="{uid}-lang"
 			class="h-11 w-full rounded-lg border border-border bg-surface px-2 text-sm"
@@ -71,15 +72,13 @@
 						: null
 				)}
 		>
-			<option value=""
-				>{prefs.m.settings.system} ({LOCALE_NAMES[
-					prefs.systemLocale
-				]})</option
-			>
+			<option value="">
+				{prefs.m.settings.system} ({LOCALE_NAMES[prefs.systemLocale]})
+			</option>
 			{#each LOCALES as locale (locale)}
-				<option value={locale} lang={locale}
-					>{LOCALE_NAMES[locale]}</option
-				>
+				<option value={locale} lang={locale}>
+					{LOCALE_NAMES[locale]}
+				</option>
 			{/each}
 		</select>
 	</div>
@@ -87,17 +86,21 @@
 		class="-mx-1 border-t border-border pt-2"
 		aria-label={prefs.m.common.info}
 	>
-		<a href="/strade" class="btn-ghost w-full justify-start"
-			><Icon name="list" size={18} />{prefs.m.seo.allStreets}</a
+		<a href="/strade" class="btn-ghost w-full justify-start">
+			<Icon name="list" size={18} />{prefs.m.seo.allStreets}
+		</a>
+		<a href="/info" class="btn-ghost w-full justify-start">
+			<Icon name="info" size={18} />{prefs.m.common.info}
+		</a>
+		<a href="/privacy" class="btn-ghost w-full justify-start">
+			<Icon name="check" size={18} />{prefs.m.common.privacy}
+		</a>
+		<a
+			href={REPO_URL}
+			class="btn-ghost w-full justify-start"
+			rel="noopener"
 		>
-		<a href="/info" class="btn-ghost w-full justify-start"
-			><Icon name="info" size={18} />{prefs.m.common.info}</a
-		>
-		<a href="/privacy" class="btn-ghost w-full justify-start"
-			><Icon name="check" size={18} />{prefs.m.common.privacy}</a
-		>
-		<a href={REPO_URL} class="btn-ghost w-full justify-start" rel="noopener"
-			><Icon name="external" size={18} />{prefs.m.common.sourceCode}</a
-		>
+			<Icon name="external" size={18} />{prefs.m.common.sourceCode}
+		</a>
 	</nav>
 </div>

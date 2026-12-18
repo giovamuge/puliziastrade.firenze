@@ -16,20 +16,20 @@
 		<a href="/" class="flex items-center gap-2.5">
 			<BrandMark />
 			<span class="leading-tight">
-				<span class="block font-serif text-lg font-semibold"
-					>{m.common.appName}</span
-				>
-				<span class="block text-xs font-medium text-muted"
-					>{m.common.city} · {m.common.tagline}</span
-				>
+				<span class="block font-serif text-lg font-semibold">
+					{m.common.appName}
+				</span>
+				<span class="block text-xs font-medium text-muted">
+					{m.common.city} · {m.common.tagline}
+				</span>
 			</span>
 		</a>
 		<div class="flex items-center gap-2">
-			<a href="/" class="btn-ghost"
-				><Icon name="map" size={18} /><span class="max-sm:sr-only"
-					>{m.common.back}</span
-				></a
-			>
+			<a href="/" class="btn-ghost">
+				<Icon name="map" size={18} /><span class="max-sm:sr-only">
+					{m.common.back}
+				</span>
+			</a>
 			<SettingsMenu />
 		</div>
 	</div>

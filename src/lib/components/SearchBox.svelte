@@ -208,20 +208,20 @@
 			>
 				<span class="min-w-0">
 					<!-- Whole name, wrapping to a second line: long names were cut on phones. -->
-					<span class="line-clamp-2 block font-medium"
-						>{item.name}</span
-					>
-					<span class="block text-xs text-muted"
-						>{prefs.m.search.segments(
+					<span class="line-clamp-2 block font-medium">
+						{item.name}
+					</span>
+					<span class="block text-xs text-muted">
+						{prefs.m.search.segments(
 							item.segmentCount
 						)}{item.sectionCount > 1
 							? ` · ${prefs.m.search.parts(item.sectionCount)}`
-							: ""}</span
-					>
+							: ""}
+					</span>
 				</span>
-				<span class="chip shrink-0 {TONE_CLASSES[status.tone]}"
-					>{status.badge}</span
-				>
+				<span class="chip shrink-0 {TONE_CLASSES[status.tone]}">
+					{status.badge}
+				</span>
 			</li>
 		{/each}
 	</ul>
