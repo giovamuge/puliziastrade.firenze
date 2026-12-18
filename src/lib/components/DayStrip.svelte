@@ -67,7 +67,7 @@
 					: cell.done
 						? 'border border-dashed border-primary/60 bg-surface-2 text-muted'
 						: 'bg-surface-2'} {cell.today
-					? 'ring-2 ring-accent'
+					? 'ring-2 ring-accent ring-inset'
 					: ''}"
 				aria-label={cell.label}
 				title={cell.sweep ?? undefined}
@@ -76,8 +76,9 @@
 					class="text-[0.65rem] font-semibold uppercase opacity-80"
 					aria-hidden="true">{cell.initial}</span
 				>
-				<span class="text-sm font-semibold tabular-nums" aria-hidden="true"
-					>{cell.number}</span
+				<span
+					class="text-sm font-semibold tabular-nums"
+					aria-hidden="true">{cell.number}</span
 				>
 				{#if cell.done}
 					<span
