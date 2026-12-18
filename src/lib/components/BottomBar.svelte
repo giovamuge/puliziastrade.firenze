@@ -103,18 +103,18 @@
 		<!-- The visible text is the accessible name; the title adds the full question for pointer users. -->
 		<button
 			type="button"
-			class="btn-primary h-14 shrink-0 rounded-full px-4 whitespace-nowrap shadow-xl shadow-black/20"
+			class="btn h-14 shrink-0 glass rounded-full px-4 whitespace-nowrap text-text hover:bg-surface-2"
 			onclick={() => app.locate(() => prefs.m)}
 			disabled={locating}
 			aria-busy={locating}
 			title={prefs.m.locate.button}
 			aria-describedby="locate-privacy"
 		>
-			{#if locating}<Icon
-					name="locate"
-					size={16}
-					class="animate-spin"
-				/>{/if}{prefs.m.locate.label}
+			<Icon
+				name="locate"
+				size={18}
+				class="text-primary-text {locating ? 'animate-spin' : ''}"
+			/>{prefs.m.locate.label}
 		</button>
 	</div>
 	<p id="locate-privacy" class="sr-only">{prefs.m.locate.privacy}</p>

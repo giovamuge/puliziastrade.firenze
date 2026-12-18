@@ -214,7 +214,7 @@
 	@apply btn text-text hover:bg-surface-2;
 }
 @utility glass {
-	@apply rounded-2xl border border-border bg-surface/95 shadow-lg backdrop-blur;
+	@apply rounded-2xl border border-border bg-surface/95 shadow-md shadow-black/8 backdrop-blur;
 }
 @utility chip {
 	@apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap;

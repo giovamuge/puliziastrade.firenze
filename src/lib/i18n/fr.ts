@@ -62,7 +62,7 @@ export const fr = {
 	},
 	actions: { reminder: "Rappel", verify: "Signaler" },
 	notice: {
-		text: "Service non officiel. Horaires issus des données ouvertes de la Ville de Florence (fournies par Alia), mis à jour chaque semaine : en cas de différence, la signalisation routière fait foi. Nous n’utilisons que du stockage technique, aucun cookie de profilage.",
+		text: "Service non officiel fondé sur les données ouvertes de la Ville de Florence, mises à jour chaque semaine. La signalisation routière fait foi. Aucun cookie de profilage.",
 		details: "Sources",
 		ok: "J’ai compris",
 	},
