@@ -1,5 +1,5 @@
 import { Redis } from "@upstash/redis";
-import { env } from "$env/dynamic/private";
+import * as env from "$app/env/private";
 
 let client: Redis | null | undefined;
 
