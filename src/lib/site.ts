@@ -3,6 +3,9 @@
  * Official channels were checked on 2026-09-24 on the Comune di Firenze
  * websites: re-verify them periodically.
  */
+/** Public source code of this site. */
+export const REPO_URL = "https://github.com/giovamuge/puliziastrade.firenze";
+
 export const OFFICIAL_CHANNELS = {
 	verifiedAt: "2026-09-24",
 	alia: {
