@@ -21,8 +21,6 @@ Progetto non ufficiale sugli <a href="https://opendata.comune.fi.it/page_dataset
   <a href="https://buymeacoffee.com/giovamuge"><img alt="Offrimi un caffè" src="https://img.shields.io/badge/offrimi%20un%20caffè-Buy%20Me%20a%20Coffee-ffdd00?logo=buymeacoffee&logoColor=black"></a>
 </p>
 
-## Anteprima
-
 <table>
   <tr>
     <th width="78%">Desktop</th>
