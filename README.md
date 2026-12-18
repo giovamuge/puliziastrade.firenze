@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero.png" alt="Strade Pulite Firenze su desktop e su telefono" width="100%">
+  <img src="docs/hero.png" alt="Strade Pulite Firenze: la mappa con la via selezionata e la prossima pulizia" width="100%">
 </p>
 
 <h1 align="center">Strade Pulite · Firenze</h1>
